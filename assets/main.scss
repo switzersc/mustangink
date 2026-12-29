@@ -1,0 +1,72 @@
+---
+---
+
+// @import "variables";
+// @import "layout";
+
+$teal: #03fcd3;
+$light-yellow: #f5f0b0;
+$turquoise: #27F5EB;
+$fuchsia: #EB27F5;
+$text-black: #1A1A1A;
+
+body {
+    background-color: $teal;
+    font-family: "Open Sans", Arial, sans-serif;
+}
+
+section {
+    width: 80%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+h1 {
+    font-family: "Dokdo", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 85px;
+    color: $text-black;
+}
+
+h2 {
+    font-family: "Dokdo", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: $text-black;
+    text-align: left;
+}
+
+.subtitle {
+    font-family: "Love Ya Like A Sister", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background-image: url("/assets/notebook-background.png");
+    display: inline-block;
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: $light-yellow;
+    margin: 15px;
+
+    align-content: center;
+
+    font-family: "Notable", sans-serif;
+    font-style: normal;
+    text-decoration: none;
+    font-size: 30px;
+    color: $fuchsia;
+}
