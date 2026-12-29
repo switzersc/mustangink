@@ -6,19 +6,14 @@ layout: default
 ---
 
 <section>
-    <h1>MUSTANG</h1>
-</section>
-
-
-<section>
     <div class="grid-container">
-        <a class="card" href="/stories">
+        <a class="card stories-bkg" href="/stories">
             STORIES
         </a>
-        <a class="card" href="/interactive-lit">
+        <a class="card intlit-bkg" href="/interactive-lit">
             INTERACTIVE LIT
         </a>
-        <a class="card" href="/zines">
+        <a class="card zine-bkg" href="/zines">
             ZINES
         </a>
     </div>
@@ -26,5 +21,7 @@ layout: default
 
 <section>
     <h2>ABOUT</h2>
-    <p></p>
+    <p>
+        I'm a writer, zinester, and interactive literature creator + performer currently based in Baltimore, MD, USA.
+    </p>
 </section>
